@@ -11,6 +11,6 @@ skinning, and how well each joint works as a tweaker for the skin around it.
 
 from facial_joints_layout.placement import JointPlacement, JointPlacementSolver
 
-__version__ = "0.6.0"
+__version__ = "0.7.0"
 
 __all__ = ["JointPlacement", "JointPlacementSolver", "__version__"]

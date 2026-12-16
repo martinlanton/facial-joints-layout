@@ -47,7 +47,7 @@ the method and its math. It is a draft, written alongside the code.
 ## Install
 
 ```bash
-pip install git+https://github.com/martinlanton/facial-joints-layout.git@v0.6.0
+pip install git+https://github.com/martinlanton/facial-joints-layout.git@v0.7.0
 ```
 
 It needs only NumPy and SciPy.
